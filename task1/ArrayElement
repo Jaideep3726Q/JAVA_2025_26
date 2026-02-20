@@ -1,0 +1,23 @@
+package javaclass;
+import java.util.Scanner;
+public class ArrayElement {
+    public static void main(String[] args) {
+
+        int[] arr = {10, 20, 30};
+
+        Scanner sc = new Scanner(System.in);
+        int index = sc.nextInt();
+
+        try {
+            System.out.println(arr[index]);
+        }
+        catch (ArrayIndexOutOfBoundsException e) {
+            System.out.println("Invalid index");
+        }
+        finally {
+            System.out.println("Array access finished");
+        }
+
+        sc.close();
+    }
+}
